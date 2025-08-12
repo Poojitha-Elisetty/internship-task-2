@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="todo.css" />
+  <style>
+    /* Small round home button */
+    .home-button {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      background-color: #185a9d;
+      color: white;
+      border: none;
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      z-index: 1000; /* Stay on top */
+    }
+
+    .home-button:hover {
+      background-color: #0f3f6d;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- Small round home button -->
+  <button class="home-button" onclick="window.location.href='../index.html'">🏠</button>
+
+  <div class="todo-container">
+    <h2>To-Do List</h2>
+
+    <!-- Input Label for Accessibility -->
+    <label for="taskInput" class="visually-hidden">Task</label>
+    <input
+      type="text"
+      id="taskInput"
+      placeholder="Enter a task"
+      aria-label="Task Input"
+    />
+
+    <button onclick="addTask()" aria-label="Add Task">Add Task</button>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="todo.js"></script>
+</body>
+</html>

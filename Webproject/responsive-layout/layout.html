@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Layout</title>
+  <link rel="stylesheet" href="layout.css" />
+  <style>
+    /* Small round home button */
+    .home-button {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      background-color: #185a9d;
+      color: white;
+      border: none;
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      z-index: 1000; /* Stay on top */
+    }
+
+    .home-button:hover {
+      background-color: #0f3f6d;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- Small round home button -->
+  <button class="home-button" onclick="window.location.href='../index.html'">🏠</button>
+
+  <header>
+    <h1>My Web Page</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+  <main class="grid-container">
+    <section class="main-content">Main Content</section>
+    <aside class="sidebar">Sidebar</aside>
+  </main>
+  <footer>Footer Content</footer>
+</body>
+</html>
